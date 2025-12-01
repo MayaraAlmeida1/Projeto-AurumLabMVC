@@ -4045,11 +4045,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\47014999869\\Desktop\\Projeto Aurum MVC\\AurumLab\\AurumLab.csproj",
+      "projectUniqueName": "C:\\Users\\47014999869\\Desktop\\Projeto-AurumLabMVC\\AurumLab\\AurumLab.csproj",
       "projectName": "AurumLab",
-      "projectPath": "C:\\Users\\47014999869\\Desktop\\Projeto Aurum MVC\\AurumLab\\AurumLab.csproj",
+      "projectPath": "C:\\Users\\47014999869\\Desktop\\Projeto-AurumLabMVC\\AurumLab\\AurumLab.csproj",
       "packagesPath": "C:\\Users\\47014999869\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\47014999869\\Desktop\\Projeto Aurum MVC\\AurumLab\\obj\\",
+      "outputPath": "C:\\Users\\47014999869\\Desktop\\Projeto-AurumLabMVC\\AurumLab\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\47014999869\\AppData\\Roaming\\NuGet\\NuGet.Config"

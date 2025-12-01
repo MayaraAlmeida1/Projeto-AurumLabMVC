@@ -12,9 +12,10 @@ namespace AurumLab.Models
         public string? NovaSenha {get; set;}
         public string? ConfirmarSenha {get; set;}
         public string? FotoBase64 {get; set;}
-        public string? FotoFinal =>
-             FotoBase64 != null ? // se não for nulo
-             $"data:image/*;base64,{FotoBase64}"
-             : "/assets/img/img-perfil.img"; // caso for nulo pega a imagem padrão
+        public string? FotoFinal => 
+                FotoBase64 != null // se não for nulo
+                ? $"data:image/*;base64,{FotoBase64}"
+                : "/assets/img/img-perfil.png"; // caso for nulo pega a imagem padrão
+
     }
 }

@@ -50,7 +50,7 @@ namespace AurumLab.Controllers
                 Email = email, 
                 Senha = hash,
                 Foto = null,
-                RegraId = 1 //aluno por padrão
+                RegraId = 1 //entra como aluno por padrão
             };
 
             //* Salvar no banco

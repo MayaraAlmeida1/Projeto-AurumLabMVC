@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "C2vbiUsh81U=",
+  "dgSpecHash": "dwAesB/c0O0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\47014999869\\Desktop\\Projeto Aurum MVC\\AurumLab\\AurumLab.csproj",
+  "projectFilePath": "C:\\Users\\47014999869\\Desktop\\Projeto-AurumLabMVC\\AurumLab\\AurumLab.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\47014999869\\.nuget\\packages\\azure.core\\1.35.0\\azure.core.1.35.0.nupkg.sha512",
     "C:\\Users\\47014999869\\.nuget\\packages\\azure.identity\\1.10.3\\azure.identity.1.10.3.nupkg.sha512",

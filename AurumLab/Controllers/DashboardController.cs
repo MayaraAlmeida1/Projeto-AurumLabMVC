@@ -59,7 +59,9 @@ namespace AurumLab.Controllers
                 DashboardViewModel viewModel = new DashboardViewModel
                 {
                     NomeUsuario = usuario?.NomeUsuario ?? "Usuário", // se o usuário não for null pega o NomeUsuario(nome que está no banco de dados), se for null ele apenas escreve "Usuário"
-                    FotoUsuario = "/assets/img/img-perfil.png",
+                    FotoUsuario = usuario?.Foto != null 
+                        ? $"data:image/*;base64,{Convert.ToBase64String(usuario.Foto)}"
+                        : "/assets/img/img-perfil.png",
 
                     TotalDispositivos = _context.Dispositivos.Count(),
                     TotalAtivos = _context.Dispositivos.Count(dispositivos => dispositivos.SituacaoOperacional == "Operando"), // Calcula total de dispositivos em situaçào operacional "Operando"
